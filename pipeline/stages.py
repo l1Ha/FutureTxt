@@ -113,7 +113,10 @@ def quality_rules(per, form: str = "novel"):
             "6) **未来为镜·映射当下**：只映射一件现实结构，靠人物付出的**具体代价**显形。\n"
             "7) **可读性**：开篇要有钩子（悖论句/倒计时/反常数字）；核心问题必须可争论，正反双方真刀真枪辩一场；\n"
             "8) 长度：全篇实际汉字数须达到约 %d 字的 85%% 以上（不足将被闸门自动补足）。\n"
-            "9) **经验回流**：动笔前先读 `knowledge/09-质量规则/03-创作教训簿.md`，逐条规避已犯过的错误。"
+            "9) **经验回流**：动笔前先读 `knowledge/09-质量规则/03-创作教训簿.md`，逐条规避已犯过的错误。\n"
+            "10) **章末钩子不适用于短篇**：单章短篇靠**留白**成立。禁止要求在结尾揭示悬念、"
+            "抛出下一章危机或制造「读者必须立刻翻页」的强钩子；结尾不解释是硬要求。"
+            "但悬念的**代价必须落地**（读者须清楚利害关系），**后果可以留白**。"
             % per
         )
     return (
@@ -871,10 +874,26 @@ def stage_review(proj: Project, cfg: Dict[str, Any], api: Dict[str, Any], only: 
     world = clip(read(proj.f_world()), 7000)
     chars = clip(read(proj.f_characters()), 4000)
     per = int(cfg.get("words_per_chapter", 3000))
+    form = work_form(cfg)
     targets = proj.chapters_range(only)
     if not targets:
         targets = list(range(1, int(cfg.get("target_chapters", 20)) + 1))
     done, failed = 0, []
+
+    if form == "short":
+        form_block = (
+            "\n【作品形态】本篇是**短篇单篇**（全篇仅此一章，约 %d 字）。"
+            "审校按短篇标准：单一效果／只有一个转折且来自主角选择／结尾不解释。\n"
+            "**「章末钩子」红线不适用于短篇**：短篇的结尾靠留白成立，不要求揭示悬念、"
+            "不要求抛出下一章危机、也不要求制造「读者必须立刻翻页」的强钩子；"
+            "凡因此判定结尾软弱者，视为误判，不得计入扣分。\n" % per
+        )
+    else:
+        form_block = (
+            "\n【作品形态】本篇是**长篇多章**（第 %d 章，共 %d 章）。"
+            "审校按长篇标准：跨章唯一、章末钩子不雷同、伏笔须有回收。\n"
+            % (targets[0] if targets else 1, int(cfg.get("target_chapters", 20)))
+        )
 
     for n in targets:
         src = proj.chapter_file(n)
@@ -901,7 +920,8 @@ def stage_review(proj: Project, cfg: Dict[str, Any], api: Dict[str, Any], only: 
                 % style_block) if style_block else ""
             user = (
                 "请审校下面这一章。\n\n"
-                f"【审校清单】\n{checklist}\n\n【质量红线】\n{quality_rules(per)}\n\n"
+                f"【审校清单】\n{checklist}\n\n【质量红线】\n{quality_rules(per, form)}\n\n"
+                f"{form_block}"
                 f"【世界观硬性设定】\n{world}\n\n【角色要点】\n{chars}\n\n"
                 f"【大纲中的本章任务】\n{_outline_block(proj, n)}\n{neigh_block}"
                 f"{style_section}"
@@ -972,7 +992,7 @@ def stage_revise(proj: Project, cfg: Dict[str, Any], api: Dict[str, Any], only: 
                           % clip(cont_report, 3000)) if cont_report else ""
             user = (
                 "请根据审校报告重写该章，保留原有剧情与硬性设定，只修正报告指出的问题。\n\n"
-                f"【质量红线（违反即返工）】\n{quality_rules(per)}\n{style_section}\n"
+                f"【质量红线（违反即返工）】\n{quality_rules(per, work_form(cfg))}\n{style_section}\n"
                 f"【大纲中的本章任务与邻章】\n{_outline_block(proj, n)}\n\n【前情摘要】\n{_continuity_block(proj)}\n{next_sum}"
                 f"【世界观硬性设定（截断）】\n{world}\n{cont_block}"
                 f"【原文章节】\n{src_text}\n\n【审校报告】\n{review}\n\n"
@@ -1024,24 +1044,47 @@ def stage_continuity(proj, cfg, api, only=None, force=False):
     machine_md, issue_count = machine_precheck(files, per)
 
     sums = proj.state().get("summaries", {})
+    form = work_form(cfg)
     parts = []
     for p in files:
         n = chapter_no(p)
         body = re.sub(r"^#.*$", "", read(p), flags=re.M).strip()
-        parts.append("### 第%d章\n- 摘要：%s\n- 开头：%s…\n- 结尾：…%s" % (
-            n, sums.get(str(n), "（无摘要，据首尾判断）"),
-            re.sub(r"\s+", " ", body[:180]), re.sub(r"\s+", " ", body[-180:])))
-    evidence = clip("\n\n".join(parts), 16000)
+        if form == "short":
+            # 单章短篇：全文即证据。首尾节选会让模型看不见中间的场，
+            # 从而误报「场景缺失」「伏笔未闭环」。
+            parts.append("### 第%d章（单章短篇，以下为**全文**）\n%s" % (n, body))
+        else:
+            parts.append("### 第%d章\n- 摘要：%s\n- 开头：%s…\n- 结尾：…%s" % (
+                n, sums.get(str(n), "（无摘要，据首尾判断）"),
+                re.sub(r"\s+", " ", body[:180]), re.sub(r"\s+", " ", body[-180:])))
+    evidence = clip("\n\n".join(parts), 30000 if form == "short" else 16000)
     knowledge = _kb(proj, cfg, "continuity", cap=6000)
+    must_check = (
+        "必查：1) 跨章重复场景/桥段/台词/结尾句；2) 数值与时间线矛盾（含与硬性设定冲突）；"
+        "3) 章末钩子雷同；4) 视角越界；5) 人物状态前后矛盾。"
+        if form != "short" else
+        "必查：1) 全文数值与时间线矛盾（含与硬性设定、账目基线冲突）；2) 伏笔是否闭环、"
+        "是否被提前消耗；3) 视角越界（限主角一人所见）；4) 人物状态前后矛盾（年龄/亲属关系/时序）。\n"
+        "**短篇注意**：本篇是单章短篇。「章末钩子」红线不适用；结尾留白（不解释、不揭示）"
+        "不算缺陷，不得据此要求补写结局、揭示悬念或制造下一章危机。"
+    )
+    form_block = (
+        "\n【作品形态】短篇单篇（全篇仅一章）——按短篇标准复核：单一效果／一个转折／结尾不解释。\n"
+        if form == "short" else
+        "\n【作品形态】长篇多章——按长篇标准复核：跨章唯一／章末钩子不雷同。\n"
+    )
+    outline_cap = 12000 if form == "short" else 5000
     user = (
         "请做全书连续性审校——只看跨章问题（单章内部问题已由章节审校负责）。\n\n"
-        "【全书大纲（截断）】\n%s\n\n【质量红线与审校清单】\n%s\n\n"
-        "【各章证据（摘要与首尾节选）】\n%s\n\n"
-        "必查：1) 跨章重复场景/桥段/台词/结尾句；2) 数值与时间线矛盾（含与硬性设定冲突）；"
-        "3) 章末钩子雷同；4) 视角越界；5) 人物状态前后矛盾。\n\n"
+        "【全书大纲（截断）】\n%s\n\n【质量红线与审校清单】\n%s\n\n%s\n%s\n"
+        "【%s】\n%s\n\n"
+        "%s\n\n"
         "输出格式：\n# 跨章复核\n## 问题清单\n每条：【严重度 高/中/低】涉及章节 → 问题 → 修改建议\n"
         "## 结论（一句话：全书通过 / 需修改后再审）"
-        % (clip(read(proj.f_outline()), 5000), knowledge, evidence)
+        % (clip(read(proj.f_outline()), outline_cap), knowledge,
+           quality_rules(per, form), form_block, must_check,
+           "全文证据（单章短篇，全文如下）" if form == "short" else "各章证据（摘要与首尾节选）",
+           evidence)
     )
     out = llm.chat([{"role": "system", "content": SYSTEM_EDITOR},
                     {"role": "user", "content": user}], api,

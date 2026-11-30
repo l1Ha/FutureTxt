@@ -1,0 +1,28 @@
+{
+  "stages": {
+    "concept": "done",
+    "world": "done",
+    "characters": "done",
+    "outline": "done",
+    "draft": "done",
+    "review": "done",
+    "continuity": "done",
+    "assemble": "done"
+  },
+  "summaries": {},
+  "token_usage": {
+    "prompt_tokens": 151235,
+    "completion_tokens": 55566,
+    "total_tokens": 206801,
+    "by_stage": {
+      "review": {
+        "prompt_tokens": 151235,
+        "completion_tokens": 55566,
+        "total_tokens": 206801
+      }
+    }
+  },
+  "scores": {
+    "1": 7.0
+  }
+}
