@@ -1,4 +1,19 @@
 {
-  "stages": {},
-  "summaries": {}
+  "stages": {
+    "review": "done",
+    "continuity": "failed"
+  },
+  "summaries": {},
+  "token_usage": {
+    "prompt_tokens": 26172,
+    "completion_tokens": 11551,
+    "total_tokens": 37723,
+    "by_stage": {
+      "review": {
+        "prompt_tokens": 26172,
+        "completion_tokens": 11551,
+        "total_tokens": 37723
+      }
+    }
+  }
 }
