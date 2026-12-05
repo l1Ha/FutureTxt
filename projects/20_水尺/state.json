@@ -1,7 +1,7 @@
 {
   "stages": {
     "review": "done",
-    "continuity": "failed"
+    "continuity": "done"
   },
   "summaries": {},
   "token_usage": {
