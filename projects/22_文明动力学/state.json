@@ -1,4 +1,11 @@
 {
-  "stages": {},
+  "stages": {
+    "concept": "done",
+    "world": "done",
+    "characters": "done",
+    "outline": "done",
+    "draft": "done",
+    "assemble": "done"
+  },
   "summaries": {}
 }
