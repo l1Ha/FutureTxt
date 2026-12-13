@@ -134,7 +134,7 @@ Everyone looked at him.
 
 "They're the same," Lin Dayou said. "Let me leave first, and then I can get the money."
 
-Cheng Yan looked down at the record book. He had been in this business for fifty-seven years and had seen many kinds of people call two different things the same. He did not rebut.
+Cheng Yan looked down at the record book. He had been in the Audit Section for thirty-seven years and had seen many kinds of people call two different things the same. He did not rebut.
 
 "Master Lin," he said, "what if you are the last batch to leave?"
 

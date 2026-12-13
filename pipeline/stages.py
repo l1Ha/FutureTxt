@@ -451,6 +451,11 @@ class Project:
     def f_outline(self) -> str:
         return self.path("03-大纲.md")
 
+    def f_spec(self) -> str:
+        """作者自用的写作执行规范（可选）。存在时注入审校/修订提示词，
+        优先级高于通用清单——避免通用规则误判项目的专属体裁（如论文块）。"""
+        return self.path("05-写作执行规范.md")
+
     def chapters_dir(self) -> str:
         return self.path("chapters")
 
@@ -869,6 +874,29 @@ def stage_draft(proj: Project, cfg: Dict[str, Any], api: Dict[str, Any], only: O
     return msg
 
 
+def _spec_block(proj: Project, cap: int = 5000) -> str:
+    """本书专属写作执行规范（若有）——注入审校/修订提示词。
+
+    通用清单里的体裁假设（如「单段技术解释 ≤ 200 字」）对论文体长篇不成立，
+    必须让审校与修订看到项目自己的体裁约定，否则会系统性要求删掉论文块。
+    """
+    try:
+        path = proj.f_spec()
+    except Exception:
+        return ""
+    if not (path and os.path.exists(path)):
+        return ""
+    body = clip(read(path), cap)
+    if not body:
+        return ""
+    return (
+        "\n【体裁提示】若本书规范中含有「论文层／论文块」等结构性部件的约定，"
+        "该部件是本书体裁的一部分，不得以「说明文过长」「缺少故事性」为由建议删除或压缩。\n"
+        "【本书写作执行规范（作者自定；体裁与格式以本书规范为准，"
+        "与通用清单冲突时以本书为准）】\n%s\n" % body
+    )
+
+
 def stage_review(proj: Project, cfg: Dict[str, Any], api: Dict[str, Any], only: Optional[str] = None, force: bool = False) -> str:
     checklist = _kb(proj, cfg, "review", cap=10000)
     world = clip(read(proj.f_world()), 7000)
@@ -922,6 +950,7 @@ def stage_review(proj: Project, cfg: Dict[str, Any], api: Dict[str, Any], only: 
                 "请审校下面这一章。\n\n"
                 f"【审校清单】\n{checklist}\n\n【质量红线】\n{quality_rules(per, form)}\n\n"
                 f"{form_block}"
+                f"{_spec_block(proj)}"
                 f"【世界观硬性设定】\n{world}\n\n【角色要点】\n{chars}\n\n"
                 f"【大纲中的本章任务】\n{_outline_block(proj, n)}\n{neigh_block}"
                 f"{style_section}"
@@ -936,7 +965,9 @@ def stage_review(proj: Project, cfg: Dict[str, Any], api: Dict[str, Any], only: 
             )
             out = llm.chat([{"role": "system", "content": SYSTEM_EDITOR},
                             {"role": "user", "content": user}], api,
-                          temperature=0.3, max_tokens=3000, what=f"第{n}章审校")
+                          temperature=0.3,
+                          max_tokens=max(int(api.get("max_tokens", 16000)), 16000),
+                          what=f"第{n}章审校")
             write(fpath, str(out))
             proj.track_usage("review")
             done += 1
@@ -971,10 +1002,16 @@ def stage_revise(proj: Project, cfg: Dict[str, Any], api: Dict[str, Any], only: 
                 print(f"    - 第{n}章 无审校报告，先审校…")
                 stage_review(proj, cfg, api, only=str(n))
                 review = read(proj.review_file(n))
-            idx = review.rfind("## 结论")
-            conclusion = review[idx:].split("\n", 1)[1] if idx >= 0 else review
+            # 作者裁定（人工复核）优先于审校模型的原始结论：模型报告中的
+            # 「需修改后再审」是建议，作者逐条裁定后的结论才是执行依据。
+            idx = review.rfind("## 作者裁定")
+            if idx >= 0:
+                conclusion = review[idx:].split("\n", 1)[1]
+            else:
+                idx = review.rfind("## 结论")
+                conclusion = review[idx:].split("\n", 1)[1] if idx >= 0 else review
             if not force and "可直接通过" in conclusion and "需修改" not in conclusion:
-                print(f"    - 第{n}章 审校结论为通过，跳过（--force 可强制修订）")
+                print(f"    - 第{n}章 作者裁定为通过，跳过（--force 可强制修订）")
                 continue
             src_text = clean(read(src))
             before_wc = word_count(src_text)
@@ -993,11 +1030,15 @@ def stage_revise(proj: Project, cfg: Dict[str, Any], api: Dict[str, Any], only: 
             user = (
                 "请根据审校报告重写该章，保留原有剧情与硬性设定，只修正报告指出的问题。\n\n"
                 f"【质量红线（违反即返工）】\n{quality_rules(per, work_form(cfg))}\n{style_section}\n"
+                f"{_spec_block(proj)}"
                 f"【大纲中的本章任务与邻章】\n{_outline_block(proj, n)}\n\n【前情摘要】\n{_continuity_block(proj)}\n{next_sum}"
                 f"【世界观硬性设定（截断）】\n{world}\n{cont_block}"
                 f"【原文章节】\n{src_text}\n\n【审校报告】\n{review}\n\n"
                 "特别注意：重写不得引入其他章节已出现过的场景、对白、结尾句；"
                 "不得复用前情摘要中已发生过的桥段；只修复报告所列问题。\n"
+                "**硬性护栏**：不得删改本章的结构性部件（如论文块、场景余波）；"
+                "不得改动已定数字、公式、专有名词与章节标题；"
+                "若审校意见与本书写作执行规范冲突，以本书规范为准，只修规范未禁止的部分。\n"
                 f"**篇幅纪律**：修订后字数不得低于原文的 90%（原文约 {before_wc} 字）——"
                 "只修问题，不要重写整篇、不要压缩删减；若报告要求删减重复，请用等量新细节补回。\n"
                 f"输出完整重写后的章节全文（以「# 第{n}章 …」开头），长度约 {per} 字（±15%），"

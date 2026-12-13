@@ -196,11 +196,11 @@ Her household was hers alone. In autumn 2222 she had moved to Nanyu, lodging in 
 
 The settlement statement was issued that day.
 
-No seniority. Dormitory conversion by months resided: one year and eight months, converted to 3,280 yuan. Public pool balance assumption by headcount, totaling 11,640 yuan. Present value of public debt assumption, by her share, 19,400 yuan.
+No seniority. Dormitory conversion by months resided: one year and eight months, converted to 3,280 yuan. Public pool balance assumption by headcount, totaling 1,824 yuan. Present value of public debt assumption, by her share, 1,000 yuan.
 
-Forty percent deferred for one year, sixty percent paid immediately.
+Under the rules of the experiment, those leaving in the first and second batches had forty percent of the assumption deferred through the first year; the third batch and after were paid in full on the spot. She was in the third batch, the last name read out.
 
-Total paid immediately: 6,104 yuan.
+The three items on the statement were settled on the spot, six thousand one hundred and four yuan in all.
 
 Cheng Yan came out of the auditorium and saw the sheet in her hand.
 

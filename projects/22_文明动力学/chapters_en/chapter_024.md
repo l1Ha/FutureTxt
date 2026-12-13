@@ -224,9 +224,9 @@ When he finished, he pushed the Ruler half an inch toward Cheng Yan, saying it w
 
 "Used for a long time."
 
-"Forty years?"
+"Forty-two years?"
 
-"Forty years."
+"Forty-two years."
 
 Jin Changgeng looked at that graduation and asked him whether, for the number measured today, it should be recorded which graduation was used.
 
@@ -234,7 +234,7 @@ Jin Changgeng looked at that graduation and asked him whether, for the number me
 
 "Why not write who held it."
 
-"Because if you record a name, next time it has to be him," Cheng Yan said. "In these fifty years I recorded the names of seven people who held the Ruler, and later none of those seven were still around."
+"Because if you record a name, next time it has to be him," Cheng Yan said. "In these fifty-six years I recorded the names of seven people who held the Ruler, and later none of those seven were still around."
 
 —
 
@@ -474,7 +474,7 @@ The Audit Office's review opinion lists eleven cases in which this paper's publi
 
 **IV. The Ruler.** The voluntary compliance rate of this paper has been measured on all occasions by one physical Ruler: forty centimeters, two thin metal strips, joined by screws at the ends, central cavity, graduations 0.50 to 0.99, major graduations 0.80, 0.90, 0.95. The Ruler is neither a measuring instrument nor a statistical tool; the reading of the Ruler is people's choices under specific conditions, and must be held by a party not affiliated with the evaluated party. This is the first page left by this paper's teacher Meng Jiming: if an indicator is produced by the evaluated party, it is not an indicator.
 
-This paper declares: after June 9, 2243, this paper no longer holds this Ruler. This Ruler was handed to Shao Yang, bookkeeper of the Nanyu Autonomous Community. On the same day, Shao Yang broke it with both hands; the Ruler snapped into two pieces, the break on one side of the 0.80 major graduation—this major graduation, from forty years of repeated holding, had become thinner than the others. The author of this paper took these two pieces and placed them on the last page of Nanyu's Exit Register. This paper declares: this paper does not claim the significance of this disposition. This paper only records its form and its day.
+This paper declares: after June 9, 2243, this paper no longer holds this Ruler. This Ruler was handed to Shao Yang, bookkeeper of the Nanyu Autonomous Community. On the same day, Shao Yang broke it with both hands; the Ruler snapped into two pieces, the break on one side of the 0.80 major graduation—this major graduation, from forty-two years of repeated holding, had become thinner than the others. The author of this paper took these two pieces and placed them on the last page of Nanyu's Exit Register. This paper declares: this paper does not claim the significance of this disposition. This paper only records its form and its day.
 
 **V. The Example of the Blank Column.** Meng Jiming changed the third column of the audit form to a blank column in 2178. Among his effects another copy is kept: a year-end situation table of a certain county, 1936, the seventh column blank, an ink dot at the bottom right, and on the back six characters by Meng Jiming: The example of the blank column—someone did it first. This paper copies this record here because the last page of this paper is also blank, and has only one line of handwriting on it. This paper declares this copy was not discovered by this paper: the author of this paper saw this item in June 2241 while inventorying the archives transferred by the research group at the Lizhou Historical Archives; the handwriting on the back was identified on the spot by a staff member of the Archives as written by Meng Jiming.
 

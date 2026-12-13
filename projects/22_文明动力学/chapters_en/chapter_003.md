@@ -216,7 +216,7 @@ October 11, memorandum. One page.
 
 The text had only five sentences: confederation name, measurement date, values of four variables, critical term, critical date. Two blank lines below the last sentence, for the recipient's acknowledgment.
 
-The print shop was across from the Administrative Office, two mao per sheet. Cheng Yan waited in the shop while the clerk trimmed, bound, and clipped the paper. He watched it come out of the machine, the surface still warm. The whole sheet contained only 137 Chinese characters.
+The print shop was across from the Administrative Office, two mao per sheet. Cheng Yan waited in the shop while the clerk trimmed, bound, and clipped the paper. He watched it come out of the machine, the surface still warm. The whole sheet contained only 237 Chinese characters.
 
 Yan He signed in a conference room. Two others were present: Deputy Director Min of the Coordination Office, and Confederation Finance Officer Zhuang Jing. Zhuang Jing, fifty-seven, asked for a draft first thing, and left with the paper folded in thirds in her inner pocket.
 

@@ -254,7 +254,7 @@ She read slowly, and that hadn’t changed in twenty-one years.
 
 “These three numbers,” she said, “what do they mean.”
 
-“Before 2225, the Federation will not enter the coercion–resistance cycle,” Cheng Yan said. “Sometime between 2225 and 2232, it will. After 2225, if nothing changes, the Federation will not extricate itself within sixty-four years.”
+“Before 2235, the Federation will not enter the coercion–resistance cycle,” Cheng Yan said. “Sometime between 2235 and 2237, it will. After 2235, if nothing changes, the Federation will not extricate itself within sixty-four years.”
 
 “The window is sixty-four years.”
 
@@ -270,7 +270,7 @@ Qi Lingyi placed the sheet on the table, pressing it with both hands.
 
 Cheng Yan pushed over a third sheet.
 
-“This one,” he said. “If before 2225, the Federation’s f three-year moving average shows two consecutive years of decline, or e returns above 0.5, this forecast is voided. If the registered frequency of resistance events falls below twenty per year before 2225, this forecast is voided. If the Federation’s jurisdictional radius shrinks to within seven light-minutes, the scope of this forecast changes and must be recalculated.”
+“This one,” he said. “If before 2235, the Federation’s f three-year moving average shows two consecutive years of decline, or e returns above 0.5, this forecast is voided. If the registered frequency of resistance events falls below twenty per year before 2235, this forecast is voided. If the Federation’s jurisdictional radius shrinks to within seven light-minutes, the scope of this forecast changes and must be recalculated.”
 
 “If any one of these three occurs,” Qi Lingyi said, “you will make this number public.”
 
@@ -290,7 +290,7 @@ Qi Lingyi stacked the three sheets neatly.
 
 She pushed the sheet forward half an inch.
 
-“It’s because of us,” she said. “If the star zones know this number, next year they’ll add execution clusters. Once execution clusters are added, f goes up, e comes down. The net growth rate of resistance rises, and the window shifts left. You wrote 2225, but once we make it public, it becomes 2218.”
+“It’s because of us,” she said. “If the star zones know this number, next year they’ll add execution clusters. Once execution clusters are added, f goes up, e comes down. The net growth rate of resistance rises, and the window shifts left. You wrote 2235, but once we make it public, it becomes 2218.”
 
 “That’s your reason for not letting me make it public.”
 

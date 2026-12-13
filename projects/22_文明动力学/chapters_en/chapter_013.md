@@ -420,7 +420,7 @@ Cheng Yan finished reading, folded the paper, folded it again, and put it in the
 
 He sat there for a long time. Outside the window was the old track of Lizhou's North Ring; a train passed every twenty minutes, and the vibration came through the window frame, making the tail end of the ruler on the desk tremble slightly.
 
-The ruler was the third he had made himself. The first had inaccurate markings; the second had been sent for calibration and never returned. This one had been in use for nine years, and the bold 0.80 mark had been worn shallower than the others.
+The ruler was the third he had made himself. The first had inaccurate markings; the second had been sent for calibration and never returned. This one had been in use for eight years, and the bold 0.80 mark had been worn shallower than the others.
 
 He reached out and pressed down on the ruler. He pressed it down, and the vibration was no longer on the desk but in his fingers.
 

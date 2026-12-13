@@ -1,7 +1,7 @@
 文明动力学 (English Edition)
 By FutureTxt AI Writer
-Scope: 24 chapters / ~435091 chars
-Generated: 2026-12-11
+Scope: 24 chapters / ~435408 chars
+Generated: 2026-12-13
 ================================================
 [ SYNOPSIS ]
 In 2187, an auditor at the Metrology Institute of the Ring Belt Federation builds a forty-centimetre metal ruler and measures something no instrument had been built to measure: how far a decision still gets obeyed when nobody is sent to enforce it. His conclusion is heretical and measurable: civilizations do not collapse because they are too weak. They collapse because they grow faster than the range they can still persuade themselves to obey. Over three decades he turns that conclusion into a falsifiable model, predicts three times, and fails three times. The second failure is the one he signs: nineteen months of delay before a forced evacuation, twenty-seven deaths entered under his own name. The third answer is not a stronger model but a smaller one — an exit register that lets a community split, settle its accounts, and let those who leave go without being called traitors. In 2239 he unseals the prediction he made about his own federation, and is removed from office two years later. In 2243 the last page of Nanyu's register is weighed down by two broken pieces of the ruler.
@@ -1007,7 +1007,7 @@ October 11, memorandum. One page.
 
 The text had only five sentences: confederation name, measurement date, values of four variables, critical term, critical date. Two blank lines below the last sentence, for the recipient's acknowledgment.
 
-The print shop was across from the Administrative Office, two mao per sheet. Cheng Yan waited in the shop while the clerk trimmed, bound, and clipped the paper. He watched it come out of the machine, the surface still warm. The whole sheet contained only 137 Chinese characters.
+The print shop was across from the Administrative Office, two mao per sheet. Cheng Yan waited in the shop while the clerk trimmed, bound, and clipped the paper. He watched it come out of the machine, the surface still warm. The whole sheet contained only 237 Chinese characters.
 
 Yan He signed in a conference room. Two others were present: Deputy Director Min of the Coordination Office, and Confederation Finance Officer Zhuang Jing. Zhuang Jing, fifty-seven, asked for a draft first thing, and left with the paper folded in thirds in her inner pocket.
 
@@ -4923,7 +4923,7 @@ Cheng Yan finished reading, folded the paper, folded it again, and put it in the
 
 He sat there for a long time. Outside the window was the old track of Lizhou's North Ring; a train passed every twenty minutes, and the vibration came through the window frame, making the tail end of the ruler on the desk tremble slightly.
 
-The ruler was the third he had made himself. The first had inaccurate markings; the second had been sent for calibration and never returned. This one had been in use for nine years, and the bold 0.80 mark had been worn shallower than the others.
+The ruler was the third he had made himself. The first had inaccurate markings; the second had been sent for calibration and never returned. This one had been in use for eight years, and the bold 0.80 mark had been worn shallower than the others.
 
 He reached out and pressed down on the ruler. He pressed it down, and the vibration was no longer on the desk but in his fingers.
 
@@ -5661,7 +5661,7 @@ She read slowly, and that hadn’t changed in twenty-one years.
 
 “These three numbers,” she said, “what do they mean.”
 
-“Before 2225, the Federation will not enter the coercion–resistance cycle,” Cheng Yan said. “Sometime between 2225 and 2232, it will. After 2225, if nothing changes, the Federation will not extricate itself within sixty-four years.”
+“Before 2235, the Federation will not enter the coercion–resistance cycle,” Cheng Yan said. “Sometime between 2235 and 2237, it will. After 2235, if nothing changes, the Federation will not extricate itself within sixty-four years.”
 
 “The window is sixty-four years.”
 
@@ -5677,7 +5677,7 @@ Qi Lingyi placed the sheet on the table, pressing it with both hands.
 
 Cheng Yan pushed over a third sheet.
 
-“This one,” he said. “If before 2225, the Federation’s f three-year moving average shows two consecutive years of decline, or e returns above 0.5, this forecast is voided. If the registered frequency of resistance events falls below twenty per year before 2225, this forecast is voided. If the Federation’s jurisdictional radius shrinks to within seven light-minutes, the scope of this forecast changes and must be recalculated.”
+“This one,” he said. “If before 2235, the Federation’s f three-year moving average shows two consecutive years of decline, or e returns above 0.5, this forecast is voided. If the registered frequency of resistance events falls below twenty per year before 2235, this forecast is voided. If the Federation’s jurisdictional radius shrinks to within seven light-minutes, the scope of this forecast changes and must be recalculated.”
 
 “If any one of these three occurs,” Qi Lingyi said, “you will make this number public.”
 
@@ -5697,7 +5697,7 @@ Qi Lingyi stacked the three sheets neatly.
 
 She pushed the sheet forward half an inch.
 
-“It’s because of us,” she said. “If the star zones know this number, next year they’ll add execution clusters. Once execution clusters are added, f goes up, e comes down. The net growth rate of resistance rises, and the window shifts left. You wrote 2225, but once we make it public, it becomes 2218.”
+“It’s because of us,” she said. “If the star zones know this number, next year they’ll add execution clusters. Once execution clusters are added, f goes up, e comes down. The net growth rate of resistance rises, and the window shifts left. You wrote 2235, but once we make it public, it becomes 2218.”
 
 “That’s your reason for not letting me make it public.”
 
@@ -6967,7 +6967,7 @@ Everyone looked at him.
 
 "They're the same," Lin Dayou said. "Let me leave first, and then I can get the money."
 
-Cheng Yan looked down at the record book. He had been in this business for fifty-seven years and had seen many kinds of people call two different things the same. He did not rebut.
+Cheng Yan looked down at the record book. He had been in the Audit Section for thirty-seven years and had seen many kinds of people call two different things the same. He did not rebut.
 
 "Master Lin," he said, "what if you are the last batch to leave?"
 
@@ -7355,11 +7355,11 @@ Her household was hers alone. In autumn 2222 she had moved to Nanyu, lodging in 
 
 The settlement statement was issued that day.
 
-No seniority. Dormitory conversion by months resided: one year and eight months, converted to 3,280 yuan. Public pool balance assumption by headcount, totaling 11,640 yuan. Present value of public debt assumption, by her share, 19,400 yuan.
+No seniority. Dormitory conversion by months resided: one year and eight months, converted to 3,280 yuan. Public pool balance assumption by headcount, totaling 1,824 yuan. Present value of public debt assumption, by her share, 1,000 yuan.
 
-Forty percent deferred for one year, sixty percent paid immediately.
+Under the rules of the experiment, those leaving in the first and second batches had forty percent of the assumption deferred through the first year; the third batch and after were paid in full on the spot. She was in the third batch, the last name read out.
 
-Total paid immediately: 6,104 yuan.
+The three items on the statement were settled on the spot, six thousand one hundred and four yuan in all.
 
 Cheng Yan came out of the auditorium and saw the sheet in her hand.
 
@@ -8227,13 +8227,13 @@ Then three signatures: Jin Changgeng, Gu Jiawang, Gu Jiawang’s spouse—the na
 
 “How was the workstation settled?” Cheng Yan asked.
 
-“He worked here nine years,” Jin Changgeng said. “We don’t have workstations. We just calculated by nine years, half each, gave him six hundred.”
+“He worked here ten years,” Jin Changgeng said. “We don’t have workstations. We just calculated by ten years, half each, gave him six hundred.”
 
 “Where did the six hundred come from?”
 
 “From the ferry tolls,” Jin Changgeng said. “We collect four hundred twenty a year in tolls. Split among seven households.”
 
-“So now that he’s gone, your six households split six hundred less each year.”
+“So now that he’s gone, your six households each take ten more a year,” Cheng Yan said. “Over ten years, the six households come out six hundred ahead. That is exactly the six hundred.”
 
 “Right,” Jin Changgeng said. “So the register has to make clear: this item is taken on by our six households.”
 
@@ -8345,7 +8345,7 @@ Ying Liang said Group B gave the later number in the range; Group A was the Ston
 
 Cheng Yan placed the two reports side by side on the desk.
 
-From November 4, 2216, when it was sealed, to today: twenty-two years and five months.
+From November 4, 2216, when it was sealed, to today: twenty-two years and eight days.
 
 "The conditions are all met," Ying Liang said.
 
@@ -8557,7 +8557,7 @@ He put his hand into his coat pocket.
 
 In the pocket was a ruler. Forty centimeters long, two thin metal strips joined by a screw at the ends, with a space in between. Graduations from 0.50 to 0.99, each division 0.01, three bold marks at 0.80, 0.90, 0.95. The central cavity of the ruler body, its edges polished smooth.
 
-This was the first Consensus Ruler put into formal use; three were made, this was the third. Used for fifty years. The bold mark at 0.80 had been worn shallower than the others.
+This was the first Consensus Ruler put into formal use; three were made, this was the third. Used for thirty-eight years. The bold mark at 0.80 had been worn shallower than the others.
 
 He took the ruler out and held it up.
 
@@ -8825,9 +8825,9 @@ When he finished, he pushed the Ruler half an inch toward Cheng Yan, saying it w
 
 "Used for a long time."
 
-"Forty years?"
+"Forty-two years?"
 
-"Forty years."
+"Forty-two years."
 
 Jin Changgeng looked at that graduation and asked him whether, for the number measured today, it should be recorded which graduation was used.
 
@@ -8835,7 +8835,7 @@ Jin Changgeng looked at that graduation and asked him whether, for the number me
 
 "Why not write who held it."
 
-"Because if you record a name, next time it has to be him," Cheng Yan said. "In these fifty years I recorded the names of seven people who held the Ruler, and later none of those seven were still around."
+"Because if you record a name, next time it has to be him," Cheng Yan said. "In these fifty-six years I recorded the names of seven people who held the Ruler, and later none of those seven were still around."
 
 —
 
@@ -9075,7 +9075,7 @@ The Audit Office's review opinion lists eleven cases in which this paper's publi
 
 **IV. The Ruler.** The voluntary compliance rate of this paper has been measured on all occasions by one physical Ruler: forty centimeters, two thin metal strips, joined by screws at the ends, central cavity, graduations 0.50 to 0.99, major graduations 0.80, 0.90, 0.95. The Ruler is neither a measuring instrument nor a statistical tool; the reading of the Ruler is people's choices under specific conditions, and must be held by a party not affiliated with the evaluated party. This is the first page left by this paper's teacher Meng Jiming: if an indicator is produced by the evaluated party, it is not an indicator.
 
-This paper declares: after June 9, 2243, this paper no longer holds this Ruler. This Ruler was handed to Shao Yang, bookkeeper of the Nanyu Autonomous Community. On the same day, Shao Yang broke it with both hands; the Ruler snapped into two pieces, the break on one side of the 0.80 major graduation—this major graduation, from forty years of repeated holding, had become thinner than the others. The author of this paper took these two pieces and placed them on the last page of Nanyu's Exit Register. This paper declares: this paper does not claim the significance of this disposition. This paper only records its form and its day.
+This paper declares: after June 9, 2243, this paper no longer holds this Ruler. This Ruler was handed to Shao Yang, bookkeeper of the Nanyu Autonomous Community. On the same day, Shao Yang broke it with both hands; the Ruler snapped into two pieces, the break on one side of the 0.80 major graduation—this major graduation, from forty-two years of repeated holding, had become thinner than the others. The author of this paper took these two pieces and placed them on the last page of Nanyu's Exit Register. This paper declares: this paper does not claim the significance of this disposition. This paper only records its form and its day.
 
 **V. The Example of the Blank Column.** Meng Jiming changed the third column of the audit form to a blank column in 2178. Among his effects another copy is kept: a year-end situation table of a certain county, 1936, the seventh column blank, an ink dot at the bottom right, and on the back six characters by Meng Jiming: The example of the blank column—someone did it first. This paper copies this record here because the last page of this paper is also blank, and has only one line of handwriting on it. This paper declares this copy was not discovered by this paper: the author of this paper saw this item in June 2241 while inventorying the archives transferred by the research group at the Lizhou Historical Archives; the handwriting on the back was identified on the spot by a staff member of the Archives as written by Meng Jiming.
 

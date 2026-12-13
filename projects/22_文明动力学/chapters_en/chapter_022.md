@@ -228,13 +228,13 @@ Then three signatures: Jin Changgeng, Gu Jiawang, Gu Jiawang’s spouse—the na
 
 “How was the workstation settled?” Cheng Yan asked.
 
-“He worked here nine years,” Jin Changgeng said. “We don’t have workstations. We just calculated by nine years, half each, gave him six hundred.”
+“He worked here ten years,” Jin Changgeng said. “We don’t have workstations. We just calculated by ten years, half each, gave him six hundred.”
 
 “Where did the six hundred come from?”
 
 “From the ferry tolls,” Jin Changgeng said. “We collect four hundred twenty a year in tolls. Split among seven households.”
 
-“So now that he’s gone, your six households split six hundred less each year.”
+“So now that he’s gone, your six households each take ten more a year,” Cheng Yan said. “Over ten years, the six households come out six hundred ahead. That is exactly the six hundred.”
 
 “Right,” Jin Changgeng said. “So the register has to make clear: this item is taken on by our six households.”
 

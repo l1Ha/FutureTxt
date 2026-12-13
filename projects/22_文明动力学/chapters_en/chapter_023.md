@@ -20,7 +20,7 @@ Ying Liang said Group B gave the later number in the range; Group A was the Ston
 
 Cheng Yan placed the two reports side by side on the desk.
 
-From November 4, 2216, when it was sealed, to today: twenty-two years and five months.
+From November 4, 2216, when it was sealed, to today: twenty-two years and eight days.
 
 "The conditions are all met," Ying Liang said.
 
@@ -242,7 +242,7 @@ He put his hand into his coat pocket.
 
 In the pocket was a ruler. Forty centimeters long, two thin metal strips joined by a screw at the ends, with a space in between. Graduations from 0.50 to 0.99, each division 0.01, three bold marks at 0.80, 0.90, 0.95. The central cavity of the ruler body, its edges polished smooth.
 
-This was the first Consensus Ruler put into formal use; three were made, this was the third. Used for fifty years. The bold mark at 0.80 had been worn shallower than the others.
+This was the first Consensus Ruler put into formal use; three were made, this was the third. Used for thirty-eight years. The bold mark at 0.80 had been worn shallower than the others.
 
 He took the ruler out and held it up.
 
