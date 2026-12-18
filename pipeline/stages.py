@@ -109,7 +109,8 @@ def quality_rules(per, form: str = "novel"):
             "3) **只有一个转折**，且必须来自主角自己的选择（不得靠巧合/外力）；转折前须埋一个可复看的伏笔。\n"
             "4) **结尾不解释**：落在动作、物件或一句话上，禁止旁白总结主题、禁止排比抒情拔高、禁止二次反转。\n"
             "5) **语言经济**：删副词与形容词堆叠；细节须可触可量（价格/时长/温度/距离）；"
-            "对话不承担解释任务。\n"
+            "对话不承担条款宣讲，但须承担冲突与潜台词；**对白占 30—40%**，"
+            "不得用大段内心独白或感官比喻代替对白，也不得用对话代替场景推进。\n"
             "6) **未来为镜·映射当下**：只映射一件现实结构，靠人物付出的**具体代价**显形。\n"
             "7) **可读性**：开篇要有钩子（悖论句/倒计时/反常数字）；核心问题必须可争论，正反双方真刀真枪辩一场；\n"
             "8) 长度：全篇实际汉字数须达到约 %d 字的 85%% 以上（不足将被闸门自动补足）。\n"
@@ -130,7 +131,8 @@ def quality_rules(per, form: str = "novel"):
         "6) 未来为镜·映射当下：每项设定必须映射一个可辨认的**现实**社会结构"
         "（劳动/债务与信贷/数据与隐私/验证与信誉/气候与配额/迁移与身份/平台权力/医疗与身体…），"
         "且须在情节中以**人物付出的具体代价**显形；不得只做科技奇观或悬空设定。\n"
-        "7) **冲突**：没有反派 ≠ 没有冲突；每章至少一次活人对峙，双方都有账可算。\n"
+        "7) **冲突**：没有反派 ≠ 没有冲突；每章至少一次活人对峙，双方都有账可算；"
+        "**对白占 30—40%**，不得用内心独白或说明文代替对白，也不得用对话代替场景推进。\n"
         "8) 长度：实际汉字数须达到约 %d 字的 85%% 以上（不足将被闸门自动扩写一次）。\n"
         "9) **经验回流**：写作与修订前先读 `knowledge/09-质量规则/03-创作教训簿.md`，逐条规避已犯过的错误。"
         % per
@@ -156,6 +158,19 @@ def continuation_repeats(before: str, continuation: str) -> bool:
     tail_sents = [s for s in tail_sents if len(s) >= 12]
     cont_norm = re.sub(r"[^\u4e00-\u9fffa-zA-Z0-9]", "", continuation or "")
     return any(s in cont_norm for s in tail_sents)
+
+
+def adjacent_para_dupes(text: str) -> int:
+    """相邻段是否出现「原段 + 同义扩写段」式重复（10 字滑窗命中 ≥2 次）。"""
+    lines = [ln.strip() for ln in (text or "").splitlines() if ln.strip()]
+    count = 0
+    for a, b in zip(lines, lines[1:]):
+        if len(a) < 25 or len(b) < 25:
+            continue
+        hits = sum(1 for i in range(len(a) - 9) if a[i:i + 10] in b)
+        if hits >= 2:
+            count += 1
+    return count
 
 
 def continuation_restarts(text: str, continuation: str) -> bool:
@@ -1039,6 +1054,10 @@ def stage_revise(proj: Project, cfg: Dict[str, Any], api: Dict[str, Any], only: 
                 "**硬性护栏**：不得删改本章的结构性部件（如论文块、场景余波）；"
                 "不得改动已定数字、公式、专有名词与章节标题；"
                 "若审校意见与本书写作执行规范冲突，以本书规范为准，只修规范未禁止的部分。\n"
+                "**禁止逐段追加扩写版**：每段只写一次；扩写必须直接替换原段，"
+                "不得先保留原段、再在其后接一段同义文字；相邻两段不得出现两处以上相同的 10 字连续片段。\n"
+                "**结尾纪律**：修订后的最后一句必须落在动作、物件或一句极短台词上，"
+                "不得追加解释主题、抒情比喻或二次反转。\n"
                 f"**篇幅纪律**：修订后字数不得低于原文的 90%（原文约 {before_wc} 字）——"
                 "只修问题，不要重写整篇、不要压缩删减；若报告要求删减重复，请用等量新细节补回。\n"
                 f"输出完整重写后的章节全文（以「# 第{n}章 …」开头），长度约 {per} 字（±15%），"
@@ -1054,6 +1073,10 @@ def stage_revise(proj: Project, cfg: Dict[str, Any], api: Dict[str, Any], only: 
                     out_str = ("# %s\n\n%s" % (mtitle.group(1).strip() if mtitle else "第%d章" % n,
                                               out_str)) if mtitle else f"# 第{n}章\n\n{out_str}"
                 out_str = clean(out_str)
+                dupes = adjacent_para_dupes(out_str)
+                if dupes >= 2:
+                    print(f"    ⚠ 第{n}章修订稿检出 {dupes} 处相邻段重复扩写，已保留原稿")
+                    continue
                 out_str, gate_note = _enforce_length(api, n, "", per, out_str)
                 after_wc = word_count(META_NOTE_RE.sub("", out_str))
                 if not revision_keeps_length(before_wc, after_wc, per):
