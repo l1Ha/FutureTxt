@@ -1,0 +1,59 @@
+{
+  "stages": {
+    "concept": "done",
+    "world": "done",
+    "characters": "done",
+    "outline": "done",
+    "draft": "done",
+    "review": "done",
+    "revise": "done",
+    "continuity": "done",
+    "assemble": "done"
+  },
+  "summaries": {},
+  "token_usage": {
+    "prompt_tokens": 128591,
+    "completion_tokens": 83409,
+    "total_tokens": 212000,
+    "by_stage": {
+      "concept": {
+        "prompt_tokens": 15873,
+        "completion_tokens": 10829,
+        "total_tokens": 26702
+      },
+      "world": {
+        "prompt_tokens": 16984,
+        "completion_tokens": 14840,
+        "total_tokens": 31824
+      },
+      "characters": {
+        "prompt_tokens": 19520,
+        "completion_tokens": 7489,
+        "total_tokens": 27009
+      },
+      "outline": {
+        "prompt_tokens": 24010,
+        "completion_tokens": 3849,
+        "total_tokens": 27859
+      },
+      "draft": {
+        "prompt_tokens": 5056,
+        "completion_tokens": 14705,
+        "total_tokens": 19761
+      },
+      "review": {
+        "prompt_tokens": 28116,
+        "completion_tokens": 6698,
+        "total_tokens": 34814
+      },
+      "revise": {
+        "prompt_tokens": 19032,
+        "completion_tokens": 24999,
+        "total_tokens": 44031
+      }
+    }
+  },
+  "scores": {
+    "1": 4.0
+  }
+}
